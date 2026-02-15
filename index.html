@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Value This Deal | Free CRE Property Analysis | Powered by AcquiOS</title>
+<meta name="description" content="Get instant commercial real estate property analysis. Enter any US address for a free investment summary — AcquiScore, cap rate, comps, and risk factors. Full reports for $50.">
+<meta name="keywords" content="commercial real estate analysis, CRE property valuation, cap rate calculator, investment property analysis, AcquiOS, deal analysis">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://valuethisdeal.com/">
+<meta property="og:title" content="Value This Deal | Instant CRE Property Analysis">
+<meta property="og:description" content="Free property investment summary for any US commercial address. AcquiScore, cap rate, comps, and risk factors in seconds.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Value This Deal | Instant CRE Property Analysis">
+<link rel="canonical" href="https://valuethisdeal.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Value This Deal","description":"Instant commercial real estate property analysis and investment reports","url":"https://valuethisdeal.com","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free property summary with 5-10 investment bullet points"},"creator":{"@type":"Organization","name":"AcquiOS","url":"https://acquios.ai"}}
+</script>
+<style>
+/* ============ DESIGN SYSTEM ============ */
+:root {
+  --navy: #0B1D3A;
+  --dark: #1A2332;
+  --accent: #2E7D6F;
+  --accent-light: #3A9B8A;
+  --gold: #C9A962;
+  --gold-hover: #D4B872;
+  --light: #F5F7FA;
+  --border: #E2E6EC;
+  --text: #2C3E50;
+  --muted: #6B7B8D;
+  --white: #FFFFFF;
+  --red: #C75050;
+  --green: #2E7D6F;
+  --amber: #E6A817;
+  --font: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --radius-input: 6px;
+  --max-width: 1100px;
+  --section-pad: 60px;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font); color: var(--text); line-height: 1.65; background: var(--white); font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+
+/* ============ HEADER ============ */
+.site-header { background: var(--white); border-bottom: 1px solid var(--border); padding: 14px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.site-header .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 20px; font-weight: 800; color: var(--navy); letter-spacing: -0.3px; }
+.logo span { color: var(--accent); }
+.logo-sub { font-size: 11px; color: var(--muted); font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-left: 12px; }
+.header-right { display: flex; align-items: center; gap: 16px; }
+.header-link { font-size: 13px; font-weight: 600; color: var(--muted); transition: color 0.2s; }
+.header-link:hover { color: var(--accent); text-decoration: none; }
+.header-cta { background: var(--accent); color: white; padding: 8px 18px; border-radius: var(--radius-btn); font-size: 13px; font-weight: 600; transition: background 0.2s; }
+.header-cta:hover { background: var(--accent-light); text-decoration: none; }
+
+/* ============ HERO ============ */
+.hero { background: linear-gradient(135deg, var(--navy) 0%, #0F2847 50%, var(--dark) 100%); color: white; padding: 80px 0 90px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 700px; height: 700px; background: radial-gradient(circle, rgba(46,125,111,0.12) 0%, transparent 70%); pointer-events: none; }
+.hero::after { content: ''; position: absolute; bottom: -40%; left: -15%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(201,169,98,0.06) 0%, transparent 70%); pointer-events: none; }
+.hero-content { position: relative; z-index: 1; text-align: center; max-width: 720px; margin: 0 auto; }
+.hero-badge { display: inline-block; background: rgba(46,125,111,0.2); color: var(--accent-light); font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 20px; }
+.hero h1 { font-size: 44px; font-weight: 800; line-height: 1.12; margin-bottom: 16px; letter-spacing: -0.5px; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero-sub { font-size: 18px; color: rgba(255,255,255,0.7); margin-bottom: 36px; max-width: 560px; margin-left: auto; margin-right: auto; }
+
+/* Address Input */
+.address-form { display: flex; gap: 0; max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: var(--radius-card); padding: 6px; backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.15); }
+.address-input { flex: 1; background: var(--white); border: none; border-radius: var(--radius-input); padding: 14px 18px; font-size: 15px; font-family: var(--font); color: var(--text); outline: none; }
+.address-input::placeholder { color: #9BA8B7; }
+.address-input:focus { box-shadow: 0 0 0 2px var(--accent); }
+.btn-value { background: var(--gold); color: var(--navy); border: none; border-radius: var(--radius-btn); padding: 14px 28px; font-size: 15px; font-weight: 700; font-family: var(--font); cursor: pointer; white-space: nowrap; transition: background 0.2s, transform 0.15s; }
+.btn-value:hover { background: var(--gold-hover); transform: translateY(-1px); }
+.btn-value:active { transform: translateY(0); }
+.btn-value:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.hero-note { font-size: 13px; color: rgba(255,255,255,0.4); margin-top: 14px; }
+
+/* ============ HOW IT WORKS ============ */
+.how-it-works { background: var(--light); padding: var(--section-pad) 0; }
+.section-label { text-align: center; font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
+.section-title { text-align: center; font-size: 28px; font-weight: 700; color: var(--navy); margin-bottom: 40px; }
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.step-card { background: var(--white); border-radius: var(--radius-card); padding: 32px 28px; text-align: center; border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+.step-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+.step-num { width: 44px; height: 44px; background: var(--navy); color: var(--gold); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; margin-bottom: 16px; }
+.step-card h3 { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.step-card p { font-size: 14px; color: var(--muted); }
+.step-arrow { display: flex; align-items: center; justify-content: center; color: var(--border); font-size: 24px; }
+
+/* ============ SAMPLE PREVIEW ============ */
+.sample-preview { padding: var(--section-pad) 0; }
+.sample-frame { background: var(--light); border-radius: var(--radius-card); border: 1px solid var(--border); overflow: hidden; max-width: 900px; margin: 0 auto; position: relative; }
+.sample-browser-bar { background: #F0F2F5; padding: 10px 16px; display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--border); }
+.sample-dot { width: 10px; height: 10px; border-radius: 50%; }
+.sample-dot.r { background: #FF5F57; }
+.sample-dot.y { background: #FFBD2E; }
+.sample-dot.g { background: #28CA41; }
+.sample-url { margin-left: 12px; background: white; border-radius: 4px; padding: 4px 12px; font-size: 12px; color: var(--muted); }
+.sample-body { padding: 0; position: relative; min-height: 340px; overflow: hidden; }
+.sample-content { padding: 24px; }
+.sample-content .exec-header { background: var(--navy); color: white; padding: 10px 16px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; border-radius: 6px 6px 0 0; margin-bottom: 0; }
+.sample-content .exec-body { background: white; border: 1px solid var(--border); border-top: none; border-radius: 0 0 6px 6px; padding: 20px; margin-bottom: 16px; }
+.sample-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: center; }
+.sample-metric-val { font-size: 28px; font-weight: 800; color: var(--navy); }
+.sample-metric-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+.sample-blur { filter: blur(4px); opacity: 0.6; }
+.sample-overlay { position: absolute; bottom: 0; left: 0; right: 0; height: 200px; background: linear-gradient(to bottom, rgba(245,247,250,0) 0%, rgba(245,247,250,0.9) 50%, rgba(245,247,250,1) 100%); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 28px; }
+.sample-overlay-text { text-align: center; }
+.sample-overlay-text p { font-size: 15px; color: var(--navy); font-weight: 600; margin-bottom: 4px; }
+.sample-overlay-text span { font-size: 13px; color: var(--muted); }
+
+/* ============ TRUST BAR ============ */
+.trust-bar { background: var(--navy); padding: 28px 0; text-align: center; }
+.trust-bar p { color: rgba(255,255,255,0.6); font-size: 14px; font-weight: 500; }
+.trust-bar strong { color: rgba(255,255,255,0.9); }
+.trust-items { display: flex; justify-content: center; gap: 40px; margin-top: 12px; flex-wrap: wrap; }
+.trust-item { color: rgba(255,255,255,0.5); font-size: 13px; display: flex; align-items: center; gap: 6px; }
+.trust-item svg { width: 16px; height: 16px; fill: var(--accent-light); }
+
+/* ============ LOADING STATE ============ */
+.loading-section { padding: 120px 0; text-align: center; display: none; }
+.loader-ring { width: 64px; height: 64px; border: 4px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 24px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-msg { font-size: 16px; color: var(--muted); font-weight: 500; min-height: 24px; transition: opacity 0.3s; }
+.loading-sub { font-size: 13px; color: #A0AEBB; margin-top: 8px; }
+
+/* ============ RESULTS: FREE SUMMARY ============ */
+.results-section { display: none; }
+.results-header { background: linear-gradient(135deg, var(--navy) 0%, #0F2847 100%); color: white; padding: 36px 0; }
+.results-header h2 { font-size: 26px; font-weight: 700; margin-bottom: 4px; }
+.results-header .prop-type { display: inline-block; background: rgba(46,125,111,0.25); color: var(--accent-light); font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+.results-body { padding: 40px 0 60px; background: var(--light); }
+.results-grid { display: grid; grid-template-columns: 1fr 350px; gap: 28px; align-items: start; }
+
+/* Map */
+.map-card { background: var(--white); border-radius: var(--radius-card); overflow: hidden; border: 1px solid var(--border); margin-bottom: 24px; }
+.map-card iframe { width: 100%; height: 220px; border: none; }
+
+/* Summary Card */
+.summary-card { background: var(--white); border-radius: var(--radius-card); padding: 28px; border: 1px solid var(--border); }
+.summary-card h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.summary-card .summary-sub { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+.bullet-list { list-style: none; }
+.bullet-list li { padding: 10px 0; border-bottom: 1px solid var(--border); display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: var(--text); }
+.bullet-list li:last-child { border-bottom: none; }
+.bullet-icon { flex-shrink: 0; width: 28px; height: 28px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.bullet-icon.blue { background: #E8F0FE; color: #1A73E8; }
+.bullet-icon.green { background: #E8F5E9; color: var(--green); }
+.bullet-icon.gold { background: #FFF8E1; color: #E6A817; }
+.bullet-icon.red { background: #FDE8E8; color: var(--red); }
+.bullet-icon.purple { background: #F3E8FD; color: #7B1FA2; }
+.bullet-icon.teal { background: #E0F2F1; color: var(--accent); }
+
+/* Sidebar CTA */
+.sidebar-cta { background: var(--white); border-radius: var(--radius-card); padding: 28px; border: 2px solid var(--gold); text-align: center; position: sticky; top: 80px; }
+.sidebar-cta h3 { font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.sidebar-cta .price { font-size: 36px; font-weight: 800; color: var(--navy); margin: 12px 0 4px; }
+.sidebar-cta .price-note { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+.sidebar-cta .features { text-align: left; margin-bottom: 20px; }
+.sidebar-cta .features div { font-size: 13px; padding: 5px 0; color: var(--text); }
+.sidebar-cta .features div::before { content: '\2713 '; color: var(--accent); font-weight: 700; }
+.btn-unlock { display: block; width: 100%; background: var(--gold); color: var(--navy); border: none; border-radius: var(--radius-btn); padding: 14px; font-size: 16px; font-weight: 700; font-family: var(--font); cursor: pointer; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; box-shadow: 0 4px 16px rgba(201,169,98,0.3); }
+.btn-unlock:hover { background: var(--gold-hover); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(201,169,98,0.4); }
+.sidebar-cta .secure { font-size: 11px; color: var(--muted); margin-top: 12px; }
+
+/* ============ LOCKED PREVIEW ============ */
+.locked-section { position: relative; overflow: hidden; max-height: 500px; margin-top: 40px; }
+.locked-content { filter: blur(6px); pointer-events: none; user-select: none; opacity: 0.7; }
+.locked-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to bottom, rgba(245,247,250,0) 0%, rgba(245,247,250,0.8) 40%, rgba(245,247,250,1) 80%); display: flex; flex-direction: column; align-items: center; justify-content: center; padding-top: 60px; }
+.locked-overlay .lock-icon { font-size: 36px; margin-bottom: 12px; }
+.locked-overlay h3 { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.locked-overlay p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+
+/* ============ FULL REPORT ============ */
+.full-report-section { display: none; background: var(--white); }
+.report-actions { background: var(--light); border-bottom: 1px solid var(--border); padding: 14px 0; }
+.report-actions .container { display: flex; justify-content: space-between; align-items: center; }
+.btn-pdf { background: var(--navy); color: white; border: none; border-radius: var(--radius-btn); padding: 10px 20px; font-size: 13px; font-weight: 600; font-family: var(--font); cursor: pointer; display: flex; align-items: center; gap: 6px; transition: background 0.2s; }
+.btn-pdf:hover { background: var(--dark); }
+.btn-back { font-size: 13px; font-weight: 600; color: var(--accent); cursor: pointer; background: none; border: none; font-family: var(--font); }
+.btn-back:hover { text-decoration: underline; }
+
+/* Report Container */
+.report-wrap { max-width: 900px; margin: 0 auto; padding: 40px 24px 80px; }
+.report-title-bar { text-align: center; margin-bottom: 40px; }
+.report-title-bar h1 { font-size: 30px; font-weight: 800; color: var(--navy); text-transform: uppercase; letter-spacing: 0.5px; }
+.report-title-bar .report-address { font-size: 15px; color: var(--muted); margin-top: 4px; }
+
+/* Report Sections */
+.rpt-section { margin-bottom: 36px; }
+.rpt-section-header { font-size: 18px; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.5px; padding: 10px 16px; background: var(--navy); color: var(--white); border-radius: 6px 6px 0 0; }
+.rpt-section-body { background: var(--white); border: 1px solid var(--border); border-top: none; border-radius: 0 0 6px 6px; padding: 24px; }
+
+/* Executive Summary */
+.exec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 20px; }
+.exec-metric { text-align: center; padding: 16px; border: 1px solid var(--border); border-radius: var(--radius-card); }
+.exec-metric .metric-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.exec-metric .metric-value { font-size: 40px; font-weight: 800; color: var(--navy); line-height: 1; }
+.exec-metric .metric-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.exec-metric .rec-badge { display: inline-block; background: var(--accent); color: white; padding: 6px 20px; border-radius: 4px; font-size: 16px; font-weight: 700; letter-spacing: 1px; }
+.exec-metric .rec-badge.pass { background: var(--red); }
+.thesis-text { font-size: 14px; line-height: 1.7; color: var(--text); padding: 16px; background: var(--light); border-radius: var(--radius-input); border-left: 4px solid var(--accent); }
+
+/* Financial Performance */
+.fin-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.fin-card { text-align: center; padding: 20px; border: 1px solid var(--border); border-radius: var(--radius-card); }
+.fin-card .fin-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+.fin-card .fin-value { font-size: 32px; font-weight: 800; color: var(--navy); }
+.fin-card .fin-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+/* Tables */
+.rpt-table { width: 100%; border-collapse: collapse; }
+.rpt-table th { background: var(--navy); color: white; padding: 10px 14px; text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 0.3px; font-weight: 600; }
+.rpt-table td { padding: 10px 14px; border-bottom: 1px solid var(--border); font-size: 13px; vertical-align: top; }
+.rpt-table tr:nth-child(even) td { background: #FAFBFC; }
+.rpt-table tr:last-child td { border-bottom: none; }
+
+/* Narrative blocks */
+.rpt-narrative { font-size: 14px; line-height: 1.75; color: var(--text); }
+.rpt-narrative p { margin-bottom: 12px; }
+
+/* Badges */
+.badge { display: inline-block; padding: 2px 10px; border-radius: 16px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }
+.badge-high { background: #FDE8E8; color: var(--red); }
+.badge-medium { background: #FFF3CD; color: #856404; }
+.badge-low { background: #E8F5E9; color: #2E7D32; }
+
+/* Property Overview Grid */
+.prop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+.prop-box { border: 1px solid var(--border); border-radius: var(--radius-input); padding: 16px; }
+.prop-box h4 { font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; border-bottom: 2px solid var(--accent); padding-bottom: 6px; }
+.prop-row { display: flex; justify-content: space-between; font-size: 13px; padding: 4px 0; }
+.prop-row .prop-label { color: var(--muted); }
+.prop-row .prop-val { font-weight: 600; color: var(--navy); text-align: right; }
+
+/* Permit History */
+.permit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.permit-box { border: 1px solid var(--border); border-radius: var(--radius-input); padding: 16px; }
+.permit-box h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+.permit-date { font-size: 13px; color: var(--muted); }
+.permit-amount { font-size: 18px; font-weight: 700; color: var(--navy); margin: 4px 0; }
+
+/* Strengths */
+.strength-item { border-left: 4px solid var(--accent); padding: 16px 20px; margin-bottom: 12px; background: var(--light); border-radius: 0 var(--radius-input) var(--radius-input) 0; }
+.strength-item h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.strength-item p { font-size: 13px; color: var(--muted); }
+
+/* Risk Items */
+.risk-item { padding: 16px 20px; margin-bottom: 12px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-input); }
+.risk-item.high { border-left: 4px solid var(--red); }
+.risk-item.medium { border-left: 4px solid var(--amber); }
+.risk-item.low { border-left: 4px solid var(--accent); }
+.risk-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.risk-head h4 { font-size: 15px; font-weight: 700; color: var(--navy); }
+.risk-item p { font-size: 13px; color: var(--muted); }
+
+/* Due Diligence */
+.dd-list { list-style: none; }
+.dd-list li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--text); padding-left: 20px; position: relative; }
+.dd-list li::before { content: '\2022'; position: absolute; left: 0; color: var(--accent); font-weight: 700; font-size: 16px; }
+.dd-list li:last-child { border-bottom: none; }
+
+/* Sources */
+.sources-text { font-size: 12px; color: var(--muted); line-height: 1.7; }
+.report-date { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+
+/* ============ PAYMENT MODAL ============ */
+.modal-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(11,29,58,0.6); z-index: 200; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+.modal-overlay.active { display: flex; }
+.modal { background: var(--white); border-radius: var(--radius-card); padding: 36px; max-width: 440px; width: 90%; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
+.modal h3 { font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.modal p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+.modal .btn-unlock { margin-bottom: 10px; }
+.btn-demo { background: transparent; border: 2px solid var(--accent); color: var(--accent); border-radius: var(--radius-btn); padding: 12px; font-size: 14px; font-weight: 600; font-family: var(--font); cursor: pointer; width: 100%; transition: background 0.2s; }
+.btn-demo:hover { background: rgba(46,125,111,0.06); }
+.modal-close { position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 20px; color: var(--muted); cursor: pointer; }
+.modal .or-divider { font-size: 12px; color: var(--muted); margin: 12px 0; text-transform: uppercase; letter-spacing: 1px; }
+
+/* ============ ERROR STATE ============ */
+.error-section { display: none; padding: 100px 0; text-align: center; }
+.error-icon { font-size: 48px; margin-bottom: 16px; }
+.error-section h2 { font-size: 22px; color: var(--navy); margin-bottom: 8px; }
+.error-section p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+.btn-retry { background: var(--accent); color: white; border: none; border-radius: var(--radius-btn); padding: 12px 28px; font-size: 14px; font-weight: 600; font-family: var(--font); cursor: pointer; }
+
+/* ============ FOOTER ============ */
+.site-footer { background: var(--navy); color: rgba(255,255,255,0.5); padding: 40px 0; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
+.footer-brand { font-size: 20px; font-weight: 800; color: white; margin-bottom: 8px; }
+.footer-brand span { color: var(--accent-light); }
+.footer-desc { font-size: 13px; color: rgba(255,255,255,0.4); margin-top: 6px; }
+.site-footer h5 { color: rgba(255,255,255,0.8); font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; }
+.site-footer a { color: rgba(255,255,255,0.5); font-size: 13px; display: block; padding: 3px 0; text-decoration: none; }
+.site-footer a:hover { color: rgba(255,255,255,0.8); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 28px; padding-top: 20px; font-size: 12px; text-align: center; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1024px) {
+  :root { --section-pad: 44px; }
+  .hero h1 { font-size: 36px; }
+  .results-grid { grid-template-columns: 1fr 300px; }
+}
+@media (max-width: 768px) {
+  .hero h1 { font-size: 30px; }
+  .hero-sub { font-size: 16px; }
+  .address-form { flex-direction: column; }
+  .btn-value { width: 100%; }
+  .steps-grid { grid-template-columns: 1fr; gap: 16px; }
+  .step-arrow { display: none; }
+  .results-grid { grid-template-columns: 1fr; }
+  .sidebar-cta { position: fixed; bottom: 0; left: 0; right: 0; border-radius: 16px 16px 0 0; z-index: 50; box-shadow: 0 -4px 20px rgba(0,0,0,0.1); padding: 20px; }
+  .sidebar-cta h3, .sidebar-cta .price-note, .sidebar-cta .features, .sidebar-cta .secure { display: none; }
+  .sidebar-cta .price { font-size: 24px; margin: 0 0 10px; }
+  .results-body { padding-bottom: 120px; }
+  .exec-grid, .fin-grid, .prop-grid, .permit-grid { grid-template-columns: 1fr; }
+  .rpt-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+  .sample-metrics { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 480px) {
+  .hero { padding: 50px 0 60px; }
+  .hero h1 { font-size: 26px; }
+  .section-title { font-size: 22px; }
+  .logo { font-size: 17px; }
+  .logo-sub { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container">
+    <div style="display:flex;align-items:center;">
+      <a href="/" class="logo" style="text-decoration:none;">Acqui<span>OS</span></a>
+      <span class="logo-sub">Value This Deal</span>
+    </div>
+    <div class="header-right">
+      <a href="https://acquios.ai" target="_blank" class="header-link">Powered by AcquiOS.ai</a>
+      <a href="https://acquios.ai" target="_blank" class="header-cta">Learn About AcquiOS</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ LANDING STATE ============ -->
+<div data-state="landing">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Free Instant Analysis</div>
+        <h1>Know What a Deal Is Worth<br><em>Before You Make an Offer</em></h1>
+        <p class="hero-sub">Enter any US commercial property address and get an AI-powered investment summary in seconds. Unlock the full acquisition report for $50.</p>
+        <div class="address-form">
+          <input type="text" id="address-input" class="address-input" placeholder="Enter a commercial property address..." autocomplete="off">
+          <button id="btn-value" class="btn-value" onclick="handleAnalyze()">Value This Deal</button>
+        </div>
+        <p class="hero-note">Works with industrial, multifamily, retail, office, and mixed-use properties across the US.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-label">How It Works</div>
+      <h2 class="section-title">Institutional-Grade Analysis in 3 Steps</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Enter an Address</h3>
+          <p>Type any US commercial property address. Our AI identifies the property and pulls market data automatically.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Get a Free Summary</h3>
+          <p>Receive 5-10 bullet points covering cap rate, occupancy, market context, AcquiScore, and key risk factors.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Unlock Full Report</h3>
+          <p>Pay $50 to access the complete acquisition report with comps, financials, demographics, and due diligence priorities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Report Preview -->
+  <section class="sample-preview">
+    <div class="container">
+      <div class="section-label">What You Get</div>
+      <h2 class="section-title">A Complete Acquisition Report</h2>
+      <div class="sample-frame">
+        <div class="sample-browser-bar">
+          <div class="sample-dot r"></div>
+          <div class="sample-dot y"></div>
+          <div class="sample-dot g"></div>
+          <div class="sample-url">valuethisdeal.com/report</div>
+        </div>
+        <div class="sample-body">
+          <div class="sample-content">
+            <div class="exec-header">Executive Summary</div>
+            <div class="exec-body">
+              <div class="sample-metrics">
+                <div><div class="sample-metric-val">87</div><div class="sample-metric-label">AcquiScore</div></div>
+                <div><div class="sample-metric-val">60%</div><div class="sample-metric-label">Confidence</div></div>
+                <div><div class="sample-metric-val" style="color:var(--accent);">BUY</div><div class="sample-metric-label">Recommendation</div></div>
+              </div>
+            </div>
+            <div class="sample-blur">
+              <div class="exec-header">Financial Performance</div>
+              <div class="exec-body">
+                <div class="sample-metrics">
+                  <div><div class="sample-metric-val">$443,911</div><div class="sample-metric-label">NOI</div></div>
+                  <div><div class="sample-metric-val">5.74%</div><div class="sample-metric-label">Cap Rate</div></div>
+                  <div><div class="sample-metric-val">$260</div><div class="sample-metric-label">Price/SF</div></div>
+                </div>
+              </div>
+              <div class="exec-header">Sales Comparables Analysis</div>
+              <div class="exec-body" style="min-height:80px;"></div>
+            </div>
+          </div>
+          <div class="sample-overlay">
+            <div class="sample-overlay-text">
+              <p>15 detailed sections including comps, financials, risk analysis & more</p>
+              <span>Enter an address above to get started</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section class="trust-bar">
+    <div class="container">
+      <p>Powered by <strong>AcquiOS.ai</strong> &mdash; the AI-native acquisitions platform for commercial real estate</p>
+      <div class="trust-items">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+          SOC 2 Certified
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+          Institutional-Grade Data
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.92 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.08 16zm2.95-8H5.08a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+          Covers All 50 States
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ LOADING STATE ============ -->
+<section class="loading-section" data-state="loading">
+  <div class="container">
+    <div class="loader-ring"></div>
+    <div class="loading-msg" id="loading-msg">Locating property records...</div>
+    <div class="loading-sub">This typically takes 5-10 seconds</div>
+  </div>
+</section>
+
+<!-- ============ ERROR STATE ============ -->
+<section class="error-section" data-state="error">
+  <div class="container">
+    <div class="error-icon">&#9888;</div>
+    <h2>Something Went Wrong</h2>
+    <p id="error-msg">We couldn't analyze this property. Please check the address and try again.</p>
+    <button class="btn-retry" onclick="goHome()">Try Another Address</button>
+  </div>
+</section>
+
+<!-- ============ FREE RESULTS STATE ============ -->
+<div class="results-section" data-state="results_free">
+  <div class="results-header">
+    <div class="container">
+      <h2 id="results-address"></h2>
+      <span class="prop-type" id="results-type"></span>
+    </div>
+  </div>
+  <div class="results-body">
+    <div class="container">
+      <div class="results-grid">
+        <div>
+          <!-- Map -->
+          <div class="map-card">
+            <iframe id="results-map" src="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <!-- Free Summary -->
+          <div class="summary-card">
+            <h3>Investment Summary</h3>
+            <p class="summary-sub">AI-generated analysis based on public data and market intelligence</p>
+            <ul class="bullet-list" id="summary-bullets"></ul>
+          </div>
+
+          <!-- Locked Preview -->
+          <div class="locked-section">
+            <div class="locked-content" id="locked-preview-content"></div>
+            <div class="locked-overlay">
+              <div class="lock-icon">&#128274;</div>
+              <h3>Full Report Locked</h3>
+              <p>Unlock 15 detailed sections including comps, financials, and risk analysis</p>
+              <button class="btn-unlock" onclick="handleUnlock()" style="width:auto;padding:14px 36px;">Unlock Full Report &mdash; $50</button>
+            </div>
+          </div>
+        </div>
+        <!-- Sidebar CTA -->
+        <div class="sidebar-cta" id="sidebar-cta">
+          <h3>Full Acquisition Report</h3>
+          <div class="price">$50</div>
+          <div class="price-note">One-time payment</div>
+          <div class="features">
+            <div>AcquiScore & Recommendation</div>
+            <div>NOI, Cap Rate & Financials</div>
+            <div>Sales & Rent Comparables</div>
+            <div>Market Overview & Demographics</div>
+            <div>Risk Factors with Severity</div>
+            <div>Due Diligence Checklist</div>
+            <div>Downloadable PDF Report</div>
+          </div>
+          <button class="btn-unlock" onclick="handleUnlock()">Unlock Full Report</button>
+          <div class="secure">&#128274; Secure payment via Stripe</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FULL REPORT STATE ============ -->
+<div class="full-report-section" data-state="results_full">
+  <div class="report-actions">
+    <div class="container">
+      <button class="btn-back" onclick="goHome()">&larr; Analyze Another Property</button>
+      <button class="btn-pdf" onclick="downloadPDF()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download PDF
+      </button>
+    </div>
+  </div>
+  <div class="report-wrap" id="full-report"></div>
+</div>
+
+<!-- ============ PAYMENT MODAL ============ -->
+<div class="modal-overlay" id="payment-modal">
+  <div class="modal" style="position:relative;">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <h3>Unlock Full Report</h3>
+    <p>Get the complete acquisition analysis with 15 detailed sections, comparable sales, risk factors, and a downloadable PDF.</p>
+    <div class="price" style="font-size:36px;font-weight:800;color:var(--navy);margin:16px 0 4px;">$50</div>
+    <div style="font-size:13px;color:var(--muted);margin-bottom:20px;">One-time payment &bull; Instant access</div>
+    <button class="btn-unlock" onclick="processPayment()" style="margin-bottom:10px;">Pay with Stripe</button>
+    <div class="or-divider">or</div>
+    <button class="btn-demo" onclick="showFullReport()">Preview Full Report (Demo)</button>
+    <div style="font-size:11px;color:var(--muted);margin-top:14px;">Stripe integration coming soon. Use demo to preview the report.</div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Acqui<span>OS</span></div>
+        <div class="footer-desc">AI-native acquisitions platform for commercial real estate. Analyze deals in seconds, not hours.</div>
+      </div>
+      <div>
+        <h5>Product</h5>
+        <a href="https://acquios.ai" target="_blank">AcquiOS Platform</a>
+        <a href="https://acquios.ai" target="_blank">Enterprise Pricing</a>
+        <a href="https://acquios.ai" target="_blank">API Documentation</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="https://acquios.ai" target="_blank">About</a>
+        <a href="mailto:hello@acquios.ai">Contact</a>
+        <a href="https://acquios.ai" target="_blank">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 AcquiOS. All rights reserved. Value This Deal is a product of AcquiOS.ai.
+    </div>
+  </div>
+</footer>
+
+<!-- html2pdf.js for PDF export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+/* ============ CONFIGURATION ============ */
+const CONFIG = {
+  USE_MOCK_DATA: true,
+  API_BASE: 'https://api.acquios.ai',
+  STRIPE_MODE: 'mock', // 'mock' | 'live'
+  STRIPE_PUBLISHABLE_KEY: 'pk_live_YOUR_KEY',
+  ENDPOINTS: {
+    freeSummary: '/api/vtd/analyze-summary',
+    fullReport: '/api/vtd/analyze-full',
+    createCheckout: '/api/vtd/create-checkout-session',
+    verifyPayment: '/api/vtd/verify-payment',
+  }
+};
+
+/* ============ STATE MACHINE ============ */
+const STATES = { LANDING: 'landing', LOADING: 'loading', RESULTS_FREE: 'results_free', RESULTS_FULL: 'results_full', ERROR: 'error' };
+let currentState = STATES.LANDING;
+let currentAddress = '';
+let freeSummaryData = null;
+let fullReportData = null;
+
+function setState(s) {
+  currentState = s;
+  document.querySelectorAll('[data-state]').forEach(el => {
+    el.style.display = 'none';
+  });
+  document.querySelectorAll(`[data-state="${s}"]`).forEach(el => {
+    el.style.display = 'block';
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function goHome() {
+  currentAddress = '';
+  freeSummaryData = null;
+  fullReportData = null;
+  document.getElementById('address-input').value = '';
+  setState(STATES.LANDING);
+}
+
+/* ============ LOADING ANIMATION ============ */
+const LOADING_MSGS = [
+  'Locating property records...',
+  'Analyzing comparable sales...',
+  'Calculating cap rate metrics...',
+  'Evaluating market conditions...',
+  'Assessing risk factors...',
+  'Generating AcquiScore...',
+  'Preparing your summary...'
+];
+let loadingInterval = null;
+
+function startLoading() {
+  let i = 0;
+  const el = document.getElementById('loading-msg');
+  el.textContent = LOADING_MSGS[0];
+  loadingInterval = setInterval(() => {
+    i++;
+    if (currentState !== STATES.LOADING) { clearInterval(loadingInterval); return; }
+    el.style.opacity = 0;
+    setTimeout(() => {
+      el.textContent = LOADING_MSGS[i % LOADING_MSGS.length];
+      el.style.opacity = 1;
+    }, 200);
+  }, 1400);
+}
+
+/* ============ MOCK DATA ============ */
+const MOCK_SUMMARY = {
+  propertyType: 'Industrial Warehouse',
+  summary: [
+    { icon: 'blue', text: '29,700 SF industrial warehouse on 3.11 acres, built 2023. Single-tenant NNN lease with Class A specifications including 26-foot clear height.' },
+    { icon: 'green', text: 'Currently 100% occupied by SRS Distribution (wholly owned subsidiary of Home Depot). Investment-grade tenant credit: S&P A, Moody\'s A2.' },
+    { icon: 'gold', text: 'Estimated AcquiScore: 82-90 out of 100. Strong fundamentals warrant further analysis through full acquisition report.' },
+    { icon: 'teal', text: 'Estimated cap rate: 5.5% - 6.0% based on current NNN lease structure and comparable market transactions in the area.' },
+    { icon: 'purple', text: 'Submarket vacancy approximately 1-1.5%, significantly below metro average of 8.9%. Supply-constrained infill corridor.' },
+    { icon: 'green', text: 'Key strength: Brand new 2023 construction eliminates near-term CapEx risk. Absolute NNN structure transfers all operating expenses to tenant.' },
+    { icon: 'gold', text: 'Rent escalations of 3% annually provide built-in inflation protection over the lease term with two 5-year renewal options.' },
+    { icon: 'red', text: 'Primary risk: Single-tenant concentration. If tenant vacates, property faces re-leasing period, though market fundamentals support rapid absorption.' }
+  ]
+};
+
+const MOCK_FULL_REPORT = {
+  title: '489 N BROADMORE WAY INDUSTRIAL WAREHOUSE',
+  address: '489 N Broadmore Way, Nampa, Idaho 83687',
+  executiveSummary: {
+    acquiScore: 87,
+    confidence: 60,
+    confidenceNote: 'OM review, limited T12',
+    recommendation: 'BUY',
+    thesis: 'Home Depot-backed NNN lease with investment-grade credit (A/A2) in supply-constrained Nampa market (1-1.5% vacancy vs 8.9% metro). Brand new 2023 construction eliminates near-term CapEx risk. Competitive pricing at $260/SF with 5.74% cap rate. Recommendation: BUY (strong fundamentals, but limited T12 financials warrant caution until due diligence confirms assumptions).'
+  },
+  financials: {
+    noi: '$443,911',
+    noiSub: 'annually on $7.74M price',
+    capRate: '5.74%',
+    capRateSub: 'on $7.74M price',
+    priceSF: '$260',
+    priceSFSub: '29,700 SF building'
+  },
+  investmentThesis: 'Rare combination of institutional-grade credit, pristine condition eliminating CapEx risk, and strategic positioning in supply-constrained corridor. Absolute NNN with 3% escalations provides predictable, inflation-protected cash flow backed by $392B guarantor. At $260/SF, pricing competitive versus market averages and below replacement cost. 5.74% cap rate compresses modestly versus market, justified by zero landlord obligations and minimal default risk. Nampa\'s 1-1.5% vacancy and sustained absorption underscore demand despite metro supply increases. 15+ years CapEx runway, Home Depot\'s stable outlook, and Treasure Valley growth trajectory offer defensive income with appreciation potential.',
+  nextSteps: 'Submit Letter of Intent at $7.74M asking price contingent on 30-day due diligence including lease file review, Phase I environmental, and ALTA survey. Strong credit, new construction, and NNN structure support aggressive pursuit. Consider requesting seller-provided estoppel certificate and Home Depot corporate guarantee confirmation. Arrange site tour and adjacent property visit to assess industrial park quality and tenant operations.',
+  salesComps: [
+    { property: '479 N Broadmore Way', location: 'Nampa (adjacent)', size: '14,792 SF', date: 'Q2 2025', price: '$270/SF (est)', notes: 'Built 2024, similar park, Fortune 500 tenant NNN lease' },
+    { property: 'Park84 Building 1', location: 'Nampa, ID', size: '97,000 SF', date: 'Q1 2024', price: '$240/SF', notes: '2024 construction, multi-tenant speculative, no lease in place' },
+    { property: 'Red River Logistics Center', location: 'Boise/Meridian, ID', size: '1,000,000 SF', date: 'Q2 2024', price: '$225/SF', notes: 'Large format distribution, institutional sale, partially leased' },
+    { property: 'Sky Ranch Logistics', location: 'Boise Metro, ID', size: '396,000 SF', date: 'Q1 2024', price: '$235/SF', notes: '2024 delivery, speculative development, seeking tenants' },
+    { property: 'Nampa Warehouse Portfolio Avg', location: 'Nampa, ID', size: '15,000-45,000 SF', date: '2024-2025', price: '$203-306/SF', notes: 'Market range per LoopNet/CommercialCafe - varies by age and quality' },
+    { property: '489 N Broadmore Way (Subject)', location: 'Nampa, ID', size: '29,700 SF', date: 'Current', price: '$260/SF', notes: 'Subject property - 2023 construction, SRS Distribution NNN lease' }
+  ],
+  marketPositioning: 'Subject property at $260/SF positions mid-range within Nampa industrial market, justified by Class A 2023 construction and investment-grade tenant. While metro vacancy elevated at 8.9% due to speculative supply, Nampa submarket maintains historically tight 1-1.5% vacancy. In-place rent of $14.95/SF reflects 12% premium over typical warehouse rates, warranted by zero landlord obligations and Home Depot creditworthiness. Strategic infill location with limited future development sites supports sustained rental rates and asset values.',
+  permitHistory: {
+    date: 'April 2025',
+    amount: '$194,734',
+    description: 'Site improvements including paving, fencing, and landscaping (Permit COM-04656-2024)',
+    detail: 'Single post-construction permit issued April 2025 for $194,734 in site improvements, indicating ongoing tenant commitment and property enhancements. Original construction completed 2023 under professional oversight. Zero remediation or structural permits signal quality original build.',
+    capex: 'New 2023 construction eliminates typical CapEx concerns for 10-15 years. Absolute NNN lease structure transfers all operating expenses and maintenance to tenant (SRS/Home Depot), further reducing landlord obligations. Building meets current codes without retrofit requirements.'
+  },
+  rentComps: [
+    { property: '479 N Broadmore Way', location: 'Adjacent property', type: '14,792 SF warehouse', rent: '$15.50/SF/year (est)', notes: '2024 construction, similar specifications and tenant credit' },
+    { property: 'Nampa Class A Average', location: 'Nampa market', type: '20,000-40,000 SF', rent: '$14-16/SF/year NNN', notes: 'New construction (2022-2024) with modern specs' },
+    { property: 'Park84 Asking Rates', location: 'Nampa, ID', type: 'Various', rent: '$13-14/SF/year NNN', notes: 'Speculative space, negotiable, no tenant improvements included' },
+    { property: 'Nampa Market Average', location: 'All classes', type: 'All sizes', rent: '$13.32/SF/year', notes: 'Blended average including Class B/C older stock' },
+    { property: '489 N Broadmore Way (Subject)', location: 'Subject', type: '29,700 SF', rent: '$14.95/SF/year NNN', notes: 'Current in-place rent, 12% premium over market average' }
+  ],
+  marketOverview: [
+    { metric: 'Vacancy Rate', status: '8.9%', trend: 'Elevated from 4-6% historical due to 2.2M SF speculative deliveries', notes: 'Nampa remains tight at 1-1.5%' },
+    { metric: 'Net Absorption', status: 'Canyon County: +378K SF (2024 leader)', trend: 'Strong positive absorption', notes: 'Highest absorption in metro - demand exceeds supply' },
+    { metric: 'New Construction', status: '2.2M SF delivered H1 2024', trend: 'Heavy speculative activity', notes: 'Park84, Red River, Sky Ranch driving metro vacancy increase' },
+    { metric: 'Asking Rents', status: '$13.32/SF/year average', trend: '7.4% annual increase (2024)', notes: 'Class A new construction commanding $14-16/SF premiums' },
+    { metric: 'Cap Rates', status: '5.5-6.5% range', trend: 'Stable with credit compression', notes: 'Investment-grade tenants trading sub-6% due to credit quality' }
+  ],
+  propertyOverview: {
+    description: 'Brand-new 2023 industrial warehouse in Nampa\'s prime infill corridor, 100% leased to SRS Distribution (wholly owned by Home Depot) on an absolute NNN basis. The 29,700 SF facility features modern Class A specifications including 26-foot clear height, six ground-level automatic roll-up doors, and robust power infrastructure on a 3.11-acre site with fenced yard storage.',
+    physical: { 'Rentable Area': '29,700 SF', 'Lot Size': '3.11 acres', 'Year Built': '2023' },
+    unitInfo: { 'Total Units': 'Single tenant', 'Avg Unit Size': '29,700 SF', 'Property Type': 'Industrial' },
+    classification: { 'Class': 'Class A - Brand new', 'Current Occupancy': '100% NNN lease', 'Occupancy Trend': 'Fully leased since Jan 2024' },
+    financial: { 'Net Operating Income': '$443,911.38 annually', 'Average Rent': '$14.95/SF/year NNN', 'Rent Range': '3% annual escalations', 'Rent Trends': '12% above $13.32/SF market avg' },
+    specs: { 'Clear Height': '26 feet clear', 'Dock Doors': '6 ground-level automatic roll-up', 'Power': '600 AMPS / 480V 3-phase', 'Sprinklers': 'Fully sprinklered ESFR', 'Parking': 'Generous + 1-acre fenced yard', 'Trailer Parking': 'Yes - dedicated fenced yard' },
+    location: 'Strategically positioned 3 minutes from Interstate 84 (Portland-Salt Lake corridor) and 6 minutes from Union Pacific Regional Rail Yard. Property benefits from Nampa\'s fully-leased 17-unit industrial park location within dense commercial corridor. Boise Airport and downtown accessible in 22 minutes.',
+    amenities: 'Modern industrial amenities include six automatic roll-up doors (four 16\'x14\', two 26\'x14\'), eight warehouse heaters with full insulation, window-lined perimeter providing natural light, 2,100 SF second-floor mezzanine with forklift well, 4,200 SF finished office space with break rooms and conference areas, dual electrical transformers ensuring power reliability.',
+    condition: 'Excellent - brand new 2023 construction in pristine condition. Professional build quality with institutional-grade materials and systems. Zero deferred maintenance.',
+    capexOutlook: 'Minimal CapEx required for 10-15 years due to 2023 delivery. Absolute NNN lease transfers all maintenance obligations to tenant. Expected 5-year CapEx: $0 landlord obligations.'
+  },
+  demographics: [
+    { metric: 'Population', value: '~135,000 (5-mile)', comparison: '+18% vs 2020' },
+    { metric: 'Median Household Income', value: '$65,420', comparison: '96% of state average' },
+    { metric: 'Median Age', value: '34.2 years', comparison: 'Younger than state (36.8)' },
+    { metric: 'Labor Force', value: '67,500 workers', comparison: 'Growing 2.5% annually' },
+    { metric: 'Unemployment Rate', value: '3.7%', comparison: 'Below national 4.4% average' },
+    { metric: "Bachelor's Degree+", value: '24%', comparison: 'Below state 28%' },
+    { metric: 'Population Growth (2020-2024)', value: '+15.4%', comparison: '2x Idaho growth rate' }
+  ],
+  strengths: [
+    { title: 'Investment-Grade Tenant Credit', text: 'SRS Distribution wholly owned by Home Depot (S&P: A, Moody\'s: A2, $392B market cap) provides exceptional credit security. Home Depot\'s stable outlook and strong cash generation significantly reduce default risk.' },
+    { title: 'Zero CapEx Risk - New Construction', text: '2023 delivery eliminates landlord CapEx obligations for 10-15 years. All building systems new with warranties. Absolute NNN lease transfers all maintenance to tenant.' },
+    { title: 'Infill Scarcity & Supply Constraints', text: 'Located in fully-leased 17-unit industrial park within Nampa\'s dense infill corridor. Future development constrained by limited land availability. Nampa historical vacancy 1-1.5%.' },
+    { title: 'Strategic I-84 Corridor Location', text: 'Three-minute access to Interstate 84 and six minutes to Union Pacific Rail Yard positions property ideally for distribution tenants. Boise Airport accessible in 22 minutes.' },
+    { title: 'Inflation-Protected Cash Flow', text: '3% annual rent escalations over 5-year initial term plus two 5-year options provide 15-year inflation hedge. NNN structure insulates owner from operating expense increases.' },
+    { title: 'Growing Treasure Valley Market', text: 'Boise metro added approximately 100,000 residents 2020-2024. Micron\'s semiconductor investment driving industrial demand. Nampa saw highest absorption in metro (378,000 SF in 2024).' }
+  ],
+  risks: [
+    { title: 'Broader Metro Vacancy Increase', severity: 'MEDIUM', text: 'Boise metro industrial vacancy elevated to 8.9% from historical 4-6% due to 2.2M SF speculative deliveries in 2024. Could pressure rents if absorption slows, though Nampa submarket remains tight.' },
+    { title: 'Compressed Cap Rate vs Market', severity: 'MEDIUM', text: '5.74% cap rate versus 6.0% market average represents premium pricing. While justified by Home Depot credit and new construction, limits appreciation upside.' },
+    { title: 'Short Initial Lease Term', severity: 'MEDIUM', text: '5-year initial term (expires January 2029) is shorter than institutional preferences for 7-10 year terms. Renewal options mitigate risk, but tenant could vacate.' },
+    { title: 'Single-Tenant Rollover Risk', severity: 'LOW', text: '100% occupancy by single tenant creates rollover concentration risk if SRS/Home Depot vacates. However, Class A specifications and strong market fundamentals support rapid re-leasing.' }
+  ],
+  dueDiligence: [
+    'Obtain full rent roll and lease file for detailed review of tenant obligations, renewal language, and expansion rights',
+    'Request environmental Phase I assessment to confirm no soil or groundwater concerns',
+    'Verify property tax assessments and appeal history; confirm NNN structure captures all future increases',
+    'Conduct title and survey review to confirm legal access, easements, and site dimensions',
+    'Analyze Home Depot/SRS Distribution financial performance and expansion plans in Idaho market',
+    'Engage local broker to validate rent comps, tour competing properties, and assess re-leasing risks',
+    'Model various exit scenarios: hold through option periods vs. sell at renewal, cap rate sensitivity analysis'
+  ],
+  dataSources: 'AgEquity LLC Offering Memorandum (2025), Cushman & Wakefield Boise MarketBeat Q3 2025, Crexi Market Reports 2024-2025, CBRE Industrial Market Data Q1 2025, S&P Global Ratings (Jan 2025), Moody\'s (March 2024), Nampa Building Department, TCC/Adler Industrial (2024), TOK Commercial (2024)',
+  reportDate: 'February 03, 2026'
+};
+
+/* ============ EVENT HANDLERS ============ */
+async function handleAnalyze() {
+  const addr = document.getElementById('address-input').value.trim();
+  if (!addr) { document.getElementById('address-input').focus(); return; }
+  currentAddress = addr;
+  setState(STATES.LOADING);
+  startLoading();
+
+  try {
+    if (CONFIG.USE_MOCK_DATA) {
+      await delay(3000);
+      freeSummaryData = { ...MOCK_SUMMARY, address: addr };
+    } else {
+      const res = await fetch(CONFIG.API_BASE + CONFIG.ENDPOINTS.freeSummary, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ address: addr })
+      });
+      if (!res.ok) throw new Error('API error');
+      freeSummaryData = await res.json();
+    }
+    renderFreeSummary(freeSummaryData);
+    setState(STATES.RESULTS_FREE);
+  } catch (e) {
+    document.getElementById('error-msg').textContent = 'We couldn\'t analyze this property. Please check the address and try again.';
+    setState(STATES.ERROR);
+  }
+}
+
+function handleUnlock() {
+  if (CONFIG.STRIPE_MODE === 'mock') {
+    document.getElementById('payment-modal').classList.add('active');
+  } else {
+    // Live Stripe flow
+    fetch(CONFIG.API_BASE + CONFIG.ENDPOINTS.createCheckout, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ address: currentAddress })
+    }).then(r => r.json()).then(data => {
+      window.location.href = data.checkoutUrl;
+    }).catch(() => {
+      alert('Payment service unavailable. Please try again.');
+    });
+  }
+}
+
+function closeModal() {
+  document.getElementById('payment-modal').classList.remove('active');
+}
+
+function processPayment() {
+  // Placeholder for real Stripe checkout
+  alert('Stripe checkout integration coming soon! Use the demo button below to preview the full report.');
+}
+
+async function showFullReport() {
+  closeModal();
+  setState(STATES.LOADING);
+  startLoading();
+
+  try {
+    if (CONFIG.USE_MOCK_DATA) {
+      await delay(2000);
+      fullReportData = { ...MOCK_FULL_REPORT, address: currentAddress || MOCK_FULL_REPORT.address };
+    } else {
+      const res = await fetch(CONFIG.API_BASE + CONFIG.ENDPOINTS.fullReport, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ address: currentAddress })
+      });
+      if (!res.ok) throw new Error('API error');
+      fullReportData = await res.json();
+    }
+    renderFullReport(fullReportData);
+    setState(STATES.RESULTS_FULL);
+  } catch (e) {
+    document.getElementById('error-msg').textContent = 'Unable to generate the full report. Please try again.';
+    setState(STATES.ERROR);
+  }
+}
+
+/* ============ RENDER: FREE SUMMARY ============ */
+function renderFreeSummary(data) {
+  document.getElementById('results-address').textContent = data.address || currentAddress;
+  document.getElementById('results-type').textContent = data.propertyType || 'Commercial Property';
+
+  // Map
+  const mapUrl = 'https://maps.google.com/maps?q=' + encodeURIComponent(data.address || currentAddress) + '&t=&z=15&ie=UTF8&iwloc=&output=embed';
+  document.getElementById('results-map').src = mapUrl;
+
+  // Bullets
+  const ul = document.getElementById('summary-bullets');
+  ul.innerHTML = '';
+  data.summary.forEach(item => {
+    const li = document.createElement('li');
+    li.innerHTML = `<div class="bullet-icon ${item.icon}"><span>${getIconChar(item.icon)}</span></div><div>${item.text}</div>`;
+    ul.appendChild(li);
+  });
+
+  // Locked preview
+  renderLockedPreview();
+}
+
+function getIconChar(type) {
+  const icons = { blue: '&#9899;', green: '&#10003;', gold: '&#9733;', red: '&#9888;', purple: '&#9672;', teal: '&#8599;' };
+  return icons[type] || '&#8226;';
+}
+
+function renderLockedPreview() {
+  const el = document.getElementById('locked-preview-content');
+  el.innerHTML = `
+    <div style="padding:24px;">
+      <div class="rpt-section-header">Sales Comparables Analysis</div>
+      <div class="rpt-section-body">
+        <table class="rpt-table"><thead><tr><th>Property</th><th>Location</th><th>Size</th><th>Price/SF</th><th>Notes</th></tr></thead>
+        <tbody><tr><td>Comparable Property A</td><td>Market Area</td><td>15,000 SF</td><td>$245/SF</td><td>Recent sale, similar profile</td></tr>
+        <tr><td>Comparable Property B</td><td>Metro Area</td><td>28,000 SF</td><td>$220/SF</td><td>2024 transaction, partial lease</td></tr></tbody></table>
+      </div>
+      <div style="margin-top:20px;" class="rpt-section-header">Market Overview</div>
+      <div class="rpt-section-body">
+        <table class="rpt-table"><thead><tr><th>Metric</th><th>Status</th><th>Trend</th></tr></thead>
+        <tbody><tr><td>Vacancy Rate</td><td>8.9%</td><td>Elevated from historical</td></tr>
+        <tr><td>Net Absorption</td><td>+378K SF</td><td>Strong positive</td></tr></tbody></table>
+      </div>
+      <div style="margin-top:20px;" class="rpt-section-header">Risk Factors</div>
+      <div class="rpt-section-body"><div class="risk-item medium"><div class="risk-head"><h4>Market Risk Assessment</h4><span class="badge badge-medium">MEDIUM</span></div><p>Detailed risk analysis available in the full report...</p></div></div>
+    </div>`;
+}
+
+/* ============ RENDER: FULL REPORT ============ */
+function renderFullReport(d) {
+  const el = document.getElementById('full-report');
+  el.innerHTML = `
+    <div class="report-title-bar">
+      <h1>${esc(d.title || 'ACQUISITION REPORT')}</h1>
+      <div class="report-address">${esc(d.address || currentAddress)}</div>
+    </div>
+    ${renderExecSummary(d.executiveSummary)}
+    ${renderFinancials(d.financials)}
+    ${renderNarrativeSection('Detailed Investment Thesis', d.investmentThesis)}
+    ${renderNarrativeSection('Recommended Next Steps', d.nextSteps)}
+    ${renderCompsTable('Sales Comparables Analysis', d.salesComps, ['Property','Location','Size','Date','Price/Unit','Notes'], ['property','location','size','date','price','notes'])}
+    ${renderNarrativeSection('Market Positioning', d.marketPositioning)}
+    ${renderPermitHistory(d.permitHistory)}
+    ${renderCompsTable('Rent Comparables', d.rentComps, ['Property','Location','Unit Type','Rent','Notes'], ['property','location','type','rent','notes'])}
+    ${renderMarketOverview(d.marketOverview)}
+    ${renderPropertyOverview(d.propertyOverview)}
+    ${renderDemographics(d.demographics)}
+    ${renderStrengths(d.strengths)}
+    ${renderRisks(d.risks)}
+    ${renderDueDiligence(d.dueDiligence)}
+    ${renderSources(d.reportDate, d.dataSources)}
+  `;
+}
+
+function renderExecSummary(es) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Executive Summary</div>
+    <div class="rpt-section-body">
+      <div class="exec-grid">
+        <div class="exec-metric">
+          <div class="metric-label">Acquisition Score</div>
+          <div class="metric-value">${es.acquiScore}</div>
+          <div class="metric-sub">out of 100</div>
+        </div>
+        <div class="exec-metric">
+          <div class="metric-label">Confidence Level</div>
+          <div class="metric-value">${es.confidence}%</div>
+          <div class="metric-sub">${esc(es.confidenceNote || '')}</div>
+        </div>
+        <div class="exec-metric">
+          <div class="metric-label">Recommendation</div>
+          <div style="margin-top:8px;"><span class="rec-badge ${es.recommendation === 'PASS' ? 'pass' : ''}">${esc(es.recommendation)}</span></div>
+        </div>
+      </div>
+      <div class="thesis-text"><strong>Investment Thesis:</strong> ${esc(es.thesis)}</div>
+    </div>
+  </div>`;
+}
+
+function renderFinancials(f) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header" style="display:flex;align-items:center;gap:8px;">&#9658; Financial Performance</div>
+    <div class="rpt-section-body">
+      <div class="fin-grid">
+        <div class="fin-card"><div class="fin-label">Net Operating Income</div><div class="fin-value">${esc(f.noi)}</div><div class="fin-sub">${esc(f.noiSub)}</div></div>
+        <div class="fin-card"><div class="fin-label">Cap Rate</div><div class="fin-value">${esc(f.capRate)}</div><div class="fin-sub">${esc(f.capRateSub)}</div></div>
+        <div class="fin-card"><div class="fin-label">Price Per SF</div><div class="fin-value">${esc(f.priceSF)}</div><div class="fin-sub">${esc(f.priceSFSub)}</div></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderNarrativeSection(title, text) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">${esc(title)}</div>
+    <div class="rpt-section-body"><div class="rpt-narrative"><p>${esc(text)}</p></div></div>
+  </div>`;
+}
+
+function renderCompsTable(title, comps, headers, keys) {
+  let rows = comps.map(c => '<tr>' + keys.map(k => `<td>${esc(c[k] || '')}</td>`).join('') + '</tr>').join('');
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">${esc(title)}</div>
+    <div class="rpt-section-body">
+      <table class="rpt-table"><thead><tr>${headers.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>
+    </div>
+  </div>`;
+}
+
+function renderPermitHistory(p) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Construction Quality & Permit History</div>
+    <div class="rpt-section-body">
+      <div class="permit-grid">
+        <div class="permit-box">
+          <h4>Recent Permit Activity</h4>
+          <div class="permit-date">${esc(p.date)}</div>
+          <div class="permit-amount">${esc(p.amount)}</div>
+          <p style="font-size:13px;color:var(--muted);margin-top:8px;">${esc(p.description)}</p>
+          <p style="font-size:13px;color:var(--text);margin-top:8px;">${esc(p.detail)}</p>
+        </div>
+        <div class="permit-box">
+          <h4>CapEx & Quality Indicators</h4>
+          <p style="font-size:13px;color:var(--text);">${esc(p.capex)}</p>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderMarketOverview(items) {
+  let rows = items.map(i => `<tr><td><strong>${esc(i.metric)}</strong></td><td>${esc(i.status)}</td><td>${esc(i.trend)}</td><td>${esc(i.notes)}</td></tr>`).join('');
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Market Overview</div>
+    <div class="rpt-section-body">
+      <table class="rpt-table"><thead><tr><th>Metric</th><th>Current Status</th><th>Trend</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table>
+    </div>
+  </div>`;
+}
+
+function renderPropertyOverview(po) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Property Overview</div>
+    <div class="rpt-section-body">
+      <div class="rpt-narrative"><p>${esc(po.description)}</p></div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Key Characteristics</h4>
+      <div class="prop-grid">
+        ${renderPropBox('Physical', po.physical)}
+        ${renderPropBox('Unit Info', po.unitInfo)}
+        ${renderPropBox('Classification', po.classification)}
+      </div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Financial Overview</h4>
+      <div class="prop-grid" style="grid-template-columns:1fr 1fr;">
+        ${Object.entries(po.financial).map(([k,v]) => `<div class="prop-row" style="border-bottom:1px solid var(--border);padding:8px 0;"><span class="prop-label">${esc(k)}</span><span class="prop-val">${esc(v)}</span></div>`).join('')}
+      </div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Industrial Specifications</h4>
+      <div class="prop-grid" style="grid-template-columns:1fr 1fr;">
+        ${Object.entries(po.specs).map(([k,v]) => `<div class="prop-row" style="border-bottom:1px solid var(--border);padding:8px 0;"><span class="prop-label">${esc(k)}</span><span class="prop-val">${esc(v)}</span></div>`).join('')}
+      </div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Location & Access</h4>
+      <div class="rpt-narrative"><p>${esc(po.location)}</p></div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Amenities</h4>
+      <div class="rpt-narrative"><p>${esc(po.amenities)}</p></div>
+      <h4 style="font-size:15px;font-weight:700;color:var(--navy);margin:20px 0 12px;">Property Condition Assessment</h4>
+      <div class="permit-grid">
+        <div class="permit-box"><h4>Overall</h4><p style="font-size:13px;color:var(--text);">${esc(po.condition)}</p></div>
+        <div class="permit-box"><h4>CapEx Outlook</h4><p style="font-size:13px;color:var(--text);">${esc(po.capexOutlook)}</p></div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderPropBox(title, obj) {
+  let rows = Object.entries(obj).map(([k,v]) => `<div class="prop-row"><span class="prop-label">${esc(k)}</span><span class="prop-val">${esc(v)}</span></div>`).join('');
+  return `<div class="prop-box"><h4>${esc(title)}</h4>${rows}</div>`;
+}
+
+function renderDemographics(items) {
+  let rows = items.map(i => `<tr><td><strong>${esc(i.metric)}</strong></td><td>${esc(i.value)}</td><td>${esc(i.comparison)}</td></tr>`).join('');
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Demographics (5-mile radius)</div>
+    <div class="rpt-section-body">
+      <table class="rpt-table"><thead><tr><th>Metric</th><th>Value</th><th>vs. Regional Average</th></tr></thead><tbody>${rows}</tbody></table>
+    </div>
+  </div>`;
+}
+
+function renderStrengths(items) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Strategic Strengths</div>
+    <div class="rpt-section-body">
+      ${items.map((s, i) => `<div class="strength-item"><h4>${i+1}. ${esc(s.title)}</h4><p>${esc(s.text)}</p></div>`).join('')}
+    </div>
+  </div>`;
+}
+
+function renderRisks(items) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Market Challenges & Risk Factors</div>
+    <div class="rpt-section-body">
+      ${items.map((r, i) => {
+        const cls = r.severity === 'HIGH' ? 'high' : r.severity === 'LOW' ? 'low' : 'medium';
+        const badge = r.severity === 'HIGH' ? 'badge-high' : r.severity === 'LOW' ? 'badge-low' : 'badge-medium';
+        return `<div class="risk-item ${cls}"><div class="risk-head"><h4>${i+1}. ${esc(r.title)}</h4><span class="badge ${badge}">${esc(r.severity)}</span></div><p>${esc(r.text)}</p></div>`;
+      }).join('')}
+    </div>
+  </div>`;
+}
+
+function renderDueDiligence(items) {
+  return `<div class="rpt-section">
+    <div class="rpt-section-header">Due Diligence Priorities</div>
+    <div class="rpt-section-body">
+      <ul class="dd-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+    </div>
+  </div>`;
+}
+
+function renderSources(date, sources) {
+  return `<div class="rpt-section">
+    <div style="border-top:2px solid var(--border);padding-top:20px;margin-top:20px;">
+      <div class="report-date">Report Date: ${esc(date)} | Investment Analysis Report</div>
+      <div class="sources-text"><em>Data Sources: ${esc(sources)}</em></div>
+    </div>
+  </div>`;
+}
+
+/* ============ PDF EXPORT ============ */
+function downloadPDF() {
+  const el = document.getElementById('full-report');
+  const addr = currentAddress || 'Property_Report';
+  const filename = 'AcquiOS_Report_' + addr.replace(/[^a-zA-Z0-9]/g, '_').substring(0, 50) + '.pdf';
+  html2pdf().set({
+    margin: [0.4, 0.4, 0.4, 0.4],
+    filename: filename,
+    image: { type: 'jpeg', quality: 0.95 },
+    html2canvas: { scale: 2, useCORS: true, letterRendering: true },
+    jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' },
+    pagebreak: { mode: ['css', 'legacy'], avoid: ['.rpt-section'] }
+  }).from(el).save();
+}
+
+/* ============ UTILITIES ============ */
+function delay(ms) { return new Promise(r => setTimeout(r, ms)); }
+function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+/* ============ INIT ============ */
+document.addEventListener('DOMContentLoaded', () => {
+  // Check for Stripe return
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('paid') === 'true' && params.get('session_id')) {
+    currentAddress = decodeURIComponent(params.get('address') || '');
+    showFullReport();
+    return;
+  }
+  setState(STATES.LANDING);
+
+  // Enter key triggers analyze
+  document.getElementById('address-input').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') handleAnalyze();
+  });
+});
+
+// Close modal on overlay click
+document.getElementById('payment-modal').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeModal();
+});
+</script>
+</body>
+</html>
